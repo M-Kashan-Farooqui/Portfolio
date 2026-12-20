@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kashan | Web Developer Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#141e33;--text:#eef3ff;--muted:#a8b4cc;--cyan:#67e8f9;--line:#ffffff18}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Arial, sans-serif;background:radial-gradient(circle at 80% 0%,#1a2850,transparent 32%),var(--bg);color:var(--text);line-height:1.65}
+.wrap{width:min(1050px,90%);margin:auto}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;background:#0b1020eF;border-bottom:1px solid var(--line);z-index:3}
+nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+nav a {
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav a:hover {
+    color: #8be9ff;
+    text-shadow: 0 0 10px rgba(139, 233, 255, 0.6);
+}
+.logo{font-weight:900;letter-spacing:1px}.logo span,.eyebrow{color:var(--cyan)}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.9rem}
+.hero{padding:95px 0 80px;display:grid;grid-template-columns:1.3fr .8fr;gap:40px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:bold}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.08;margin:15px 0;letter-spacing:-2px}
+h1 span{background:linear-gradient(90deg,var(--cyan),#a5b4fc);background-clip:text;color:transparent}
+.intro,.sub{color:var(--muted)}.intro{font-size:1.08rem;max-width:600px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{padding:10px 17px;border:1px solid var(--line);border-radius:9px;font-weight:bold}
+.primary{background:linear-gradient(100deg,var(--cyan),#a5b4fc);color:#07101e;border:0}
+.hero-card,.about-card,.project,.contact-box{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:25px}
+.code{background:#080d19;padding:18px;border-radius:12px;font: .9rem/2 monospace;color:#c5d2eb}
+.code b{color:var(--cyan)}section{padding:65px 0;border-top:1px solid var(--line)}
+.section-head{margin-bottom:25px}h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-top:5px}
+.about-card,.project p{color:var(--muted)}.skills-grid{display:flex;gap:11px;flex-wrap:wrap}
+.skill{background:#17243c;border:1px solid var(--line);padding:9px 15px;border-radius:9px}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.project{transition:.2s}.project:hover{transform:translateY(-4px);border-color:#67e8f966}
+.tag{font-size:.72rem;color:var(--cyan);text-transform:uppercase;letter-spacing:1px;font-weight:bold}
+.project h3{margin:8px 0 4px}.contact-box{background:linear-gradient(120deg,#67e8f915,#8b9cff18)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.85rem}
+.project .btn {
+    display: inline-flex;
+    margin-top: 14px;
+}
+
+.project {
+    padding-bottom: 30px;
+}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding:65px 0}.project-grid{grid-template-columns:1fr}.navlinks{gap:11px;font-size:.8rem}}
+@media(max-width:420px){nav{padding:12px 0;align-items:flex-start;flex-direction:column}.navlinks{width:100%;justify-content:space-between}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="logo" href="#home">KASHAN<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<div class="wrap hero" id="home">
+<div><p class="eyebrow">Junior Web Development Enthusiast</p><h1>Building for the <span>web.</span></h1>
+<p class="intro">I'm a student learning web development and creating projects with HTML, CSS, JavaScript and Bootstrap. I enjoy turning ideas into clean, useful websites.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<aside class="hero-card"><div class="code">const developer = {<br>&nbsp; name: <b>"Kashan"</b>,<br>&nbsp; focus: <b>"Web Development"</b>,<br>&nbsp; learning: <b>"Every day"</b><br>};<br><b>// Always building 🚀</b></div></aside>
+</div>
+<section id="about"><div class="wrap"><div class="section-head"><p class="eyebrow">A little about me</p><h2>Curious mind. Creative builder.</h2></div>
+<div class="about-card">I'm currently studying in Class 10 and learning AI and coding through Aptech. I enjoy building websites, experimenting with ideas and improving my coding skills through hands-on projects. I'm developing my front-end skills and looking for opportunities to learn and grow.</div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><p class="eyebrow">What I use</p><h2>My skills</h2><p class="sub">Technologies and tools I'm learning and working with.</p></div>
+<div class="skills-grid"><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">Bootstrap</span><span class="skill">C++ (Basic)</span><span class="skill">XML</span><span class="skill">Microsoft Office</span></div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head"><p class="eyebrow">Selected work</p><h2>My projects</h2></div>
+<div class="project-grid">
+    <article class="project">
+    <span class="tag">Website</span>
+    <h3>Brew Coffee</h3>
+    <p>A coffee-themed website built with HTML and CSS.</p>
+    <a class="btn primary"
+       href="https://m-kashan-farooqui.github.io/brew-coffee-kashan/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Visit Website
+    </a>
+</article>
+<article class="project">
+    <span class="tag">Website · Files unavailable</span>
+    <h3>Nature Gallery</h3>
+    <p>Collections of beautiful nature photographies and videos.</p>
+</article>
+<article class="project">
+    <span class="tag">Website</span>
+    <h3>ShopZone</h3>
+    <p>An electronics and merch store website built using HTML and Bootstrap.</p>
+    <a class="btn primary"
+       href="https://m-kashan-farooqui.github.io/ShopZone/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Visit Website
+    </a>
+</article>
+<article class="project">
+    <span class="tag">Game · In development</span>
+    <h3>Vice Metropolis</h3>
+    <p>An AI-assisted open-world game prototype exploring NPCs, traffic and mission features.</p>
+</article>
+<article class="project">
+    <span class="tag">E-commerce · In development</span>
+    <h3>Alberto Clocks</h3>
+    <p>A multi-brand watch store concept featuring well-known watch brands and product collections.</p>
+</article>
+<article class="project">
+    <span class="tag">Tool</span>
+    <h3>Calculator</h3>
+    <p>A modern calculator built with html, css and js.</p>
+    <a class="btn primary"
+       href="https://m-kashan-farooqui.github.io/Calculator/"
+       target="_blank"
+       rel="noopener noreferrer">
+        Visit tool
+    </a>
+</article>
+</div></div></section>
+<section id="contact">
+    <div class="wrap">
+        <div class="contact-box">
+            <p class="eyebrow">Let's connect</p>
+            <h2>Have a project or opportunity?</h2>
+            <p class="sub">I'd be happy to connect, learn and collaborate.</p>
+            <div class="actions">
+                <a class="btn primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=mkashanfarooqui@gmail.com">Email me</a>
+                
+                <a class="btn primary"
+                   href="tel:+923452996597">
+                    Call me
+                </a>
+
+                <a class="btn primary"
+                   href="https://www.linkedin.com/in/m-kashan-farooqui-2a9287457"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+</main><footer><div class="wrap">© <span id="year"></span> Kashan. Built with HTML & CSS.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
